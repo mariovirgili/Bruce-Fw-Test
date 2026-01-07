@@ -9,7 +9,7 @@
 Keyboard_Class Keyboard;
 // TCA8418 keyboard controller for ADV variant
 Adafruit_TCA8418 tca;
-bool UseTCA8418 = false; // Set to true to use TCA8418 (Cardputer ADV)
+bool UseTCA8418 = true; // Set to true to use TCA8418 (Cardputer ADV)
 
 // Keyboard state variables
 bool fn_key_pressed = false;
